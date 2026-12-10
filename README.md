@@ -33,6 +33,8 @@
 
 ## 📊 GitHub Stats
 
+![Metrics](https://raw.githubusercontent.com/DALLI2005/DALLI2005/main/metrics.svg)
+
 ![GitHub streak](https://streak-stats.demolab.com?user=DALLI2005&theme=github-dark-blue&hide_border=true&background=0d1117)
 
 ## 🐍 Contribution Snake
