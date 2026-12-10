@@ -29,6 +29,7 @@
 | **FaceID Turnstile Online** | Bringing the university FaceID turnstile system online | Web, API | 🔒 Private |
 | **Diplomat Exam App** | Windows exam/testing app for Diplomat University | Windows desktop | 🔒 Private |
 | **MyGov bots** | Telegram bots integrated with MyGov services | Telegram Bot API | 🔒 Private |
+| **Life Audit Bot** | Personal Telegram bot that tracks time, money and focus | Telegram Bot API | [🤖 Bot](https://t.me/LifeAuditDilshodbot) |
 | **Blog** | Personal blog | Cloudflare, VPS | [🌐 Live](https://eliboyev.uz) |
 
 ## 📊 GitHub Stats
