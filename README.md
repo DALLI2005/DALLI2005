@@ -7,12 +7,13 @@
 
 [![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=58A6FF&width=600&lines=Entrepreneur+%F0%9F%9A%80;Telegram+bots+%7C+Android+%7C+Web+admin+panels;Cybersecurity+%F0%9F%9B%A1%EF%B8%8F+OSCP;Shipping+products+with+AI+agents+%F0%9F%A4%96)](https://git.io/typing-svg)
 
-- 🚀 Founder of **Dalli Shop** — Chinese-goods dropshipping marketplace for Uzbekistan (Android app + backend + admin panel)
+- 🚀 Founder of **Dalli Shop** — Chinese-goods dropshipping marketplace for Uzbekistan
 - 🤖 I work in an **AI-assisted (agentic) workflow**: I design the idea and specs, AI coding agents implement, I test and deploy
-- 🛠 Technician at **Diplomat University** — FaceID turnstiles, exam app, help-desk bot, 100+ lab computers
+- 🛠 Technician at **Diplomat University** — FaceID turnstiles, exam app, help-desk bot, 200+ lab computers
 - 🛡 **OSCP** certified — cybersecurity & Kali Linux
-- 🇯🇵 Learning Japanese — **JLPT N5**
-- 🎓 Architecture student at **TDTU** (Tashkent State Transport University)
+- 🇯🇵 Learning Japanese — **JLPT N3**
+- 🇬🇧 Learning English — **CEFR B2**
+- 🎓 Architecture student at **TDTU**
 - 📫 Reach me: [Telegram](https://t.me/dilshod_DALLI)
 
 ## 🛠 Languages and Tools
