@@ -15,8 +15,6 @@
 - 🎓 Architecture student at **TDTU** (Tashkent State Transport University)
 - 📫 Reach me: [Telegram](https://t.me/dilshod_DALLI)
 
-[![GitHub followers](https://img.shields.io/github/followers/DALLI2005?label=Follow&style=social)](https://github.com/DALLI2005)
-
 ## 🛠 Languages and Tools
 
 [![Skills](https://skillicons.dev/icons?i=python,js,html,css,nodejs,kotlin,androidstudio,postgres,linux,ubuntu,nginx,docker,githubactions,git,github,cloudflare&perline=8)](https://github.com/DALLI2005)
@@ -36,8 +34,6 @@
 ## 📊 GitHub Stats
 
 ![GitHub streak](https://streak-stats.demolab.com?user=DALLI2005&theme=github-dark-blue&hide_border=true&background=0d1117)
-
-![Activity graph](https://github-readme-activity-graph.vercel.app/graph?username=DALLI2005&theme=github-compact&hide_border=true&bg_color=0d1117)
 
 ## 🐍 Contribution Snake
 
