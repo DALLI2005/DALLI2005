@@ -9,7 +9,7 @@
 
 - 🚀 Founder of **Dalli Shop** — Chinese-goods dropshipping marketplace for Uzbekistan
 - 🤖 I work in an **AI-assisted (agentic) workflow**: I design the idea and specs, AI coding agents implement, I test and deploy
-- 🛠 Technician at **Diplomat University** — FaceID turnstiles, exam app, help-desk bot, 200+ lab computers
+- 🛠 Technician at **Diplomat University** — FaceID turnstiles, exam app, 200+ lab computers
 - 🛡 **OSCP** certified — cybersecurity & Kali Linux
 - 🇯🇵 Learning Japanese — **JLPT N3**
 - 🇬🇧 Learning English — **CEFR B2**
@@ -26,11 +26,9 @@
 | --- | --- | --- | --- |
 | **Dalli Shop** | Dropshipping marketplace for Chinese goods: Android app, backend, admin panel | Android, Web, VPS | 🔒 Private |
 | **HEMIS NB Bot** | Telegram bot that tracks student absences (NB) from HEMIS and warns before the 25% limit | Python, GitHub Actions | 🔒 Private |
-| **Texnik Yordam Bot** | University help-desk bot: report tech issues by scanning a QR code in the room | Telegram Bot API | 🔒 Private |
 | **FaceID Turnstile Online** | Bringing the university FaceID turnstile system online | Web, API | 🔒 Private |
 | **Diplomat Exam App** | Windows exam/testing app for Diplomat University | Windows desktop | 🔒 Private |
 | **MyGov bots** | Telegram bots integrated with MyGov services | Telegram Bot API | 🔒 Private |
-| **Life Audit Bot** | Personal Telegram bot that tracks time, money and focus | Telegram Bot API | [🤖 Bot](https://t.me/LifeAuditDilshodbot) |
 | **Blog** | Personal blog | Cloudflare, VPS | [🌐 Live](https://eliboyev.uz) |
 
 ## 📊 GitHub Stats
