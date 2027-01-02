@@ -2,7 +2,7 @@
 
 ![Views](https://komarev.com/ghpvc/?username=DALLI2005&label=Views&color=1f6feb&style=flat)
 
-[![Telegram](https://img.shields.io/badge/-Telegram-26A5E4?style=flat&logo=telegram&logoColor=white)](https://t.me/dilshod_DALLI)
+[![Telegram](https://img.shields.io/badge/-Telegram-26A5E4?style=flat&logo=telegram&logoColor=white)](https://t.me/dalliai)
 [![Blog](https://img.shields.io/badge/-eliboyev.uz-0d1117?style=flat&logo=googlechrome&logoColor=white)](https://eliboyev.uz)
 
 [![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=58A6FF&width=600&lines=Entrepreneur+%F0%9F%9A%80;Telegram+bots+%7C+Android+%7C+Web+admin+panels;Cybersecurity+%F0%9F%9B%A1%EF%B8%8F+OSCP;Shipping+products+with+AI+agents+%F0%9F%A4%96)](https://git.io/typing-svg)
@@ -14,7 +14,7 @@
 - 🇯🇵 Learning Japanese — **JLPT N3**
 - 🇬🇧 Learning English — **CEFR B2**
 - 🎓 Architecture student at **TDTU**
-- 📫 Reach me: [Telegram](https://t.me/dilshod_DALLI)
+- 📫 Reach me: [Telegram](https://t.me/dalliai)
 
 ## 🛠 Languages and Tools
 
