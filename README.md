@@ -24,6 +24,7 @@
 
 | Project | What it does | Stack | Links |
 | --- | --- | --- | --- |
+| **servpulse** | Zero-dependency server health, Docker, SSL & backup monitor CLI with Telegram alerts and Markdown export | Python, Docker, CLI | [⭐ Repo](https://github.com/DALLI2005/servpulse) · [v1.0.0](https://github.com/DALLI2005/servpulse/releases/tag/v1.0.0) |
 | **Dalli Shop** | Dropshipping marketplace for Chinese goods: Android app, backend, admin panel | Android, Web, VPS | 🔒 Private |
 | **HEMIS NB Bot** | Telegram bot that tracks student absences (NB) from HEMIS and warns before the 25% limit | Python, GitHub Actions | 🔒 Private |
 | **FaceID Turnstile Online** | Bringing the university FaceID turnstile system online | Web, API | 🔒 Private |
